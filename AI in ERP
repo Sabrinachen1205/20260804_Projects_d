@@ -1,0 +1,13 @@
+</mission>
+<database>
+server:163.17.141.61,8082
+database:biz_S
+id:nutc
+pwd:business
+</database>
+<constrain>
+不可執行任何的 sql dml , dcl .
+</constrain>
+<also>
+create CLAUDE.MD AND SKILL.MD
+</also>
